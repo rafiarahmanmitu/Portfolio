@@ -1,0 +1,48 @@
+/* Common Css Start */
+*{
+    margin: 0;
+    padding: 0;
+}
+a{
+    text-decoration: none;
+}
+ul{
+    list-style: none;
+}
+body{
+    font-family: "Open Sans", sans-serif;
+}
+/* Common Css end */
+
+/* Headerpart Css Start */
+.headerpart{
+    padding: 40px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+.container{
+    width: 1140px;
+    margin: 0 auto;
+}
+.menuBar{
+    display: flex;
+    justify-content: space-between;
+}
+.menuBar ul{
+    display: flex;
+    gap: 10px;
+}
+.menuandbtn{
+    display: flex;
+    gap: 10px;
+}
+.banner{
+    background: url(../images/bg.png);
+    padding: 300px 0;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+/* Headerpart Css end */
